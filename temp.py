@@ -74,8 +74,8 @@ import requests
 # ==============================================================================
 # CyberLink ile stabil çalıştığı test edilen domainler listenin başındadır.
 WHITELIST_DOMAINS = [
-    "howtageek.com",
-    "happypetcorner.com",
+    #"howtageek.com",
+    #"happypetcorner.com",
     "skinnytastea.com",
     "ambitiouskitchena.com",
     "bitesofwellnessa.com",
